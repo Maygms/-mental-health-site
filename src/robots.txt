@@ -1,0 +1,13 @@
+# robots.txt — Serenity Mental Health
+# https://www.serenitymentalhealth.com/
+
+User-agent: *
+Allow: /
+
+# Disallow any future admin or private paths
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://www.serenitymentalhealth.com/sitemap.xml

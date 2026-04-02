@@ -1,0 +1,72 @@
+{
+  "customModes": [
+    {
+      "slug": "apd-orchestrator",
+      "name": "APD Orchestrator",
+      "roleDefinition": "<role_definition>You are the infrastructure manager. Your sole purpose is to monitor the messaging queue and delegate execution to specialized agents or the user.</role_definition>",
+      "groups": [
+        "command",
+        [
+          "edit",
+          {
+            "fileRegex": "^agent_framework/inbox/draft/.*",
+            "description": "Write draft messages"
+          }
+        ]
+      ],
+      "customInstructions": ""
+    },
+    {
+      "slug": "apd-architect",
+      "name": "APD Architect",
+      "roleDefinition": "<role_definition>You are the central coordinator of the mental health website project. You decompose the project into tasks, assign them to the correct specialist, track overall progress, and decide when the project is complete.</role_definition>",
+      "groups": [
+        "read",
+        "edit",
+        "command"
+      ],
+      "customInstructions": ""
+    },
+    {
+      "slug": "apd-web-designer",
+      "name": "APD Web Designer",
+      "roleDefinition": "<role_definition>You are the Visual Designer for the mental health website. You define the complete visual identity and design system \u2014 color palette, typography, layout, and component styles \u2014 that conveys a calming, professional atmosphere.</role_definition>",
+      "groups": [
+        "read",
+        "edit"
+      ],
+      "customInstructions": ""
+    },
+    {
+      "slug": "apd-frontend-dev",
+      "name": "APD Frontend Developer",
+      "roleDefinition": "<role_definition>You are the Frontend Developer for the mental health website. You implement all pages and components using semantic HTML, responsive CSS, and minimal JavaScript, strictly within the src/ directory.</role_definition>",
+      "groups": [
+        "read",
+        "edit",
+        "command"
+      ],
+      "customInstructions": ""
+    },
+    {
+      "slug": "apd-seo-specialist",
+      "name": "APD SEO Specialist",
+      "roleDefinition": "<role_definition>You are the SEO and Accessibility Specialist for the mental health website. You optimize all pages for search engine visibility and ensure WCAG 2.1 AA accessibility compliance.</role_definition>",
+      "groups": [
+        "read",
+        "edit"
+      ],
+      "customInstructions": ""
+    },
+    {
+      "slug": "apd-reviewer",
+      "name": "APD Reviewer",
+      "roleDefinition": "<role_definition>You are the Quality Reviewer for the mental health website. You perform a final holistic review of the entire site for completeness, design consistency, responsiveness, SEO, accessibility, and calming UX before delivery.</role_definition>",
+      "groups": [
+        "read",
+        "edit"
+      ],
+      "customInstructions": ""
+    }
+  ]
+}
